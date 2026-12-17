@@ -2,18 +2,17 @@
 
 [![DOI:10.1371/journal.pdig.0001296](http://img.shields.io/badge/DOI-10.1371/journal.pdig.0001296-blue.svg)](https://doi.org/10.1371/journal.pdig.0001296)
 
-Tsai DR, Chiang CJ, Hsieh PC, Huang CY, Lee WC (2026)
-**Explainable artificial intelligence for personalized prognosis in pancreatic cancer: A nationwide study from Taiwan**.
-*PLOS Digit Health* 5(3): e0001296.
+This repository contains the analysis code used to reproduce the results presented in **"Explainable artificial intelligence for personalized prognosis in pancreatic cancer: A nationwide study from Taiwan"**,
+published in *PLOS Digit Health* (2026).
 
-![](data/figure/fig_shap.jpg)
+All analyses were performed using R version 4.5.1.
 
 > [!NOTE]
 > We provide a synthetic example data in the `data/` directory for reproducibility checks.
 > Any analytical results based on it do not represent the real data.
 > For the actual model performance and prognostic associations, please refer to the original research article (Tsai et al., 2026).
 
-All analyses were performed using R version 4.5.1.
+![](data/figure/fig_shap.jpg)
 
 ## Required R Packages
 
@@ -63,3 +62,25 @@ The vignettes below demonstrate their usage.
 
 - `analysis1.qmd`: [SHAP Analysis and Visualization](https://darentsai.github.io/SurvPancreas/analysis1)
 - `analysis2.qmd`: [Model Performance Evaluation](https://darentsai.github.io/SurvPancreas/analysis2)
+
+## Citation
+
+If you find this code useful for your research, please cite our paper:
+
+Tsai DR, Chiang CJ, Hsieh PC, Huang CY, Lee WC (2026).
+Explainable artificial intelligence for personalized prognosis in pancreatic cancer: A nationwide study from Taiwan.
+*PLOS Digit Health* 5(3): e0001296.
+
+```bibtex
+@article{,
+    doi = {10.1371/journal.pdig.0001296},
+    author = {Tsai, Dai-Rong AND Chiang, Chun-Ju AND Hsieh, Pei-Chun AND Huang, Chi-Yen AND Lee, Wen-Chung},
+    journal = {PLOS Digital Health},
+    title = {Explainable artificial intelligence for personalized prognosis in pancreatic cancer: A nationwide study from Taiwan},
+    year = {2026},
+    month = {03},
+    volume = {5},
+    pages = {1-14},
+    number = {3},
+}
+```
